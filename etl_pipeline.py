@@ -2,8 +2,7 @@ import yfinance as yf
 import pandas as pd
 from database import engine
 
-DEFAULT_TICKERS = ["SPY", "QQQ", "GLD", "TLT", "AAPL"]
-
+DEFAULT_TICKERS = ["NIFTYBEES.NS", "GOLDBEES.NS", "TCS.NS", "HDFCBANK.NS", "RELIANCE.NS"]
 def fetch_data(tickers: list = None, period: str = "2y") -> pd.DataFrame:
     """Extracts adjusted close prices from Yahoo Finance."""
     if tickers is None:
